@@ -14,4 +14,6 @@ Every patch can be turned on or off under **Configure Settings → Dxcufgb's pat
 | **Monk's TokenBar: let a faded token bar reach the screen edges** | on | Turns the **Monk's TokenBar: fade and screen edges** patch on or off. Does nothing when Monk's **Allow Fade** is off. |
 | **Move a token with the ruler (Space)** | on | Turns the **Move a token with the ruler** patch on or off. |
 
+The token bar's last position is also stored in a hidden setting (**Monk's TokenBar: saved position**) that is not shown in the settings window. Monk's **Reset Position** clears it.
+
 See [Patches](Patches) for what each patch fixes.
